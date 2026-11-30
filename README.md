@@ -27,7 +27,7 @@
 ## 02 / избранное
 
 ### 01 — Stacklight
-[![stacklight](https://img.shields.io/badge/stacklight-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Kiraschima/stacklight) [![site](https://img.shields.io/badge/site-000000?style=flat-square&logo=githubpages&logoColor=white)](https://kiraschima.github.io/stacklight/)
+[![stacklight](https://img.shields.io/badge/stacklight-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Kiraschima/stacklight) [![site](https://img.shields.io/badge/site-000000?style=flat-square)](https://kiraschima.github.io/stacklight/)
 
 Независимый каталог AI-инструментов для малого бизнеса и фрилансеров: 60 сервисов, 8 категорий, честные цены и готовые стеки.
 
@@ -61,7 +61,7 @@
 
 [![telegram](https://img.shields.io/badge/telegram-000000?style=flat-square&logo=telegram&logoColor=white)](https://t.me/stachkligh) `@stachkligh` — Stacklight  
 [![email](https://img.shields.io/badge/email-000000?style=flat-square)](mailto:hello@stacklight.by) `hello@stacklight.by`  
-[![site](https://img.shields.io/badge/site-000000?style=flat-square&logo=githubpages&logoColor=white)](https://kiraschima.github.io/stacklight/) `kiraschima.github.io/stacklight`  
+[![site](https://img.shields.io/badge/site-000000?style=flat-square)](https://kiraschima.github.io/stacklight/) `kiraschima.github.io/stacklight`  
 [![instagram](https://img.shields.io/badge/instagram-000000?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/stak.light/) `@stak.light` — Stacklight
 
 <p align="center">
