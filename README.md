@@ -26,21 +26,21 @@
 
 ## 02 / избранное
 
-**01 — Stacklight**  
+### 01 — Stacklight
 [![stacklight](https://img.shields.io/badge/stacklight-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Kiraschima/stacklight) [![site](https://img.shields.io/badge/site-000000?style=flat-square&logo=githubpages&logoColor=white)](https://kiraschima.github.io/stacklight/)
 
 Независимый каталог AI-инструментов для малого бизнеса и фрилансеров: 60 сервисов, 8 категорий, честные цены и готовые стеки.
 
 `Python` `HTML/CSS` `PHP` `GitHub Actions`
 
-**02 — ASCII Neon Player**  
+### 02 — ASCII Neon Player
 [![ascii-player](https://img.shields.io/badge/ascii--player-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Kiraschima/ascii-player)
 
 Терминальный ASCII-видеоплеер с неоновым свечением: 24-битный цвет, управление в реальном времени и режим камеры.
 
 `Python` `OpenCV` `NumPy`
 
-**03 — TouchDesigner Work**  
+### 03 — TouchDesigner Work
 [![touchdesigner](https://img.shields.io/badge/touchdesigner-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Kiraschima/My-Touch-designer-work)
 
 Эксперименты в TouchDesigner: глитч, волновые формы и видео-трекинг.
