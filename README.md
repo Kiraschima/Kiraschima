@@ -34,6 +34,4 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://kiraschima.github.io/Kiraschima/contributions.html">открыть интерактивную версию →</a>
-</p>
+
