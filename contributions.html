@@ -25,13 +25,13 @@
     .weeks { display: flex; gap: 2px; }
     .week { display: flex; flex-direction: column; gap: 2px; }
     .days { position: absolute; left: 0; top: 18px; width: 30px; }
-    .day { position: absolute; left: 0; color: var(--dim); font-size: 9px; line-height: 12px; }
-    .cell { width: 12px; height: 12px; border-radius: 2px; position: relative; }
+    .day { position: absolute; left: 0; color: var(--dim); font-size: 9px; line-height: 14px; }
+    .cell { width: 14px; height: 14px; border-radius: 2px; position: relative; }
     .cell.level-0 { background: var(--bg); border: 1px solid var(--line); }
-    .cell.level-1 { background: #3a3a44; }
-    .cell.level-2 { background: #6e6e7a; }
-    .cell.level-3 { background: #a8a8b4; }
-    .cell.level-4 { background: #eeeeF3; }
+    .cell.level-1 { background: #565662; }
+    .cell.level-2 { background: #8a8a96; }
+    .cell.level-3 { background: #c2c2ca; }
+    .cell.level-4 { background: #ffffff; }
     .cell.ghost { visibility: hidden; }
     .cell.filled { cursor: crosshair; transform-origin: center; transition: opacity 1.15s ease, transform .45s ease; }
     .cell.filled:hover { opacity: 0; transform: scale(1.9); transition: opacity .12s ease, transform .12s ease; z-index: 3; }
@@ -55,22 +55,22 @@
       <div class="chart">
         <div class="months">
           <span class="month" style="left: 0px">дек</span>
-          <span class="month" style="left: 56px">янв</span>
-          <span class="month" style="left: 126px">фев</span>
-          <span class="month" style="left: 182px">мар</span>
-          <span class="month" style="left: 238px">апр</span>
-          <span class="month" style="left: 294px">май</span>
-          <span class="month" style="left: 364px">июн</span>
-          <span class="month" style="left: 420px">июл</span>
-          <span class="month" style="left: 476px">авг</span>
-          <span class="month" style="left: 546px">сен</span>
-          <span class="month" style="left: 602px">окт</span>
-          <span class="month" style="left: 672px">ноя</span>
+          <span class="month" style="left: 64px">янв</span>
+          <span class="month" style="left: 144px">фев</span>
+          <span class="month" style="left: 208px">мар</span>
+          <span class="month" style="left: 272px">апр</span>
+          <span class="month" style="left: 336px">май</span>
+          <span class="month" style="left: 416px">июн</span>
+          <span class="month" style="left: 480px">июл</span>
+          <span class="month" style="left: 544px">авг</span>
+          <span class="month" style="left: 624px">сен</span>
+          <span class="month" style="left: 688px">окт</span>
+          <span class="month" style="left: 768px">ноя</span>
         </div>
         <div class="days">
-          <span class="day" style="top: 14px">пн</span>
-          <span class="day" style="top: 42px">ср</span>
-          <span class="day" style="top: 70px">пт</span>
+          <span class="day" style="top: 16px">пн</span>
+          <span class="day" style="top: 48px">ср</span>
+          <span class="day" style="top: 80px">пт</span>
         </div>
         <div class="weeks">
           <div class="week">
