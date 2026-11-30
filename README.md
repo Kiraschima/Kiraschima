@@ -29,7 +29,9 @@
 ## contributions in the last year
 
 <p align="center">
-  <img src="./assets/contributions.svg" alt="55 contributions in the last year" width="100%">
+  <a href="https://kiraschima.github.io/Kiraschima/contributions.html">
+    <img src="./assets/contributions.svg" alt="55 contributions in the last year" width="100%">
+  </a>
 </p>
 
 <p align="center">
