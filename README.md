@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner-light.svg" alt="kiraschima — present day, present time" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-poster.png">
+    <img src="./assets/banner.gif" alt="kiraschima — двоичное растение, растущее на чёрном фоне" width="100%">
   </picture>
 </p>
 
@@ -51,12 +51,20 @@
 
 ## 03 / стек
 
-- **код** — `Python` `JavaScript` `PHP` 
-- **визуал** — `OpenCV` `NumPy` `TouchDesigner`
-- **веб** — `HTML` `CSS` `GitHub Pages` `GitHub Actions`
+```text
+code    Python · JavaScript · PHP
+visual  OpenCV · NumPy · TouchDesigner
+web     HTML · CSS · GitHub Pages · GitHub Actions
+```
 
 ---
 
+## 04 / контакты
+
+[![telegram](https://img.shields.io/badge/telegram-000000?style=flat-square&logo=telegram&logoColor=white)](https://t.me/stachkligh) `@stachkligh` — Stacklight  
+[![email](https://img.shields.io/badge/email-000000?style=flat-square)](mailto:hello@stacklight.by) `hello@stacklight.by`  
+[![site](https://img.shields.io/badge/site-000000?style=flat-square)](https://kiraschima.github.io/stacklight/) `kiraschima.github.io/stacklight`  
+[![instagram](https://img.shields.io/badge/instagram-000000?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/stak.light/) `@stak.light` — Stacklight
 
 <p align="center">
   <sub>present day, present time · layer 07</sub>
