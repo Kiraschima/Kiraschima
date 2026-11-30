@@ -1,65 +1,37 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-poster.png">
-    <img src="./assets/banner.gif" alt="kiraschima — двоичное растение, растущее на чёрном фоне" width="100%">
-  </picture>
+  <img src="./assets/banner.gif" alt="kiraschima — двоичное растение, растущее на чёрном фоне" width="100%">
 </p>
 
 <p align="center">
   <sub>Python-инструменты, ASCII-визуал и генеративная графика</sub>
 </p>
 
-## 01 / обо мне
+## обо мне
 
-Креативный разработчик. Собираю небольшие инструменты на стыке кода, ASCII и глитча: терминальный плеер, статические сайты, генеративную графику в TouchDesigner.
+Меня зовут Kiraschima, я разработчик. Пишу на Python, делаю сайты и небольшие инструменты, экспериментирую с ASCII-графикой и TouchDesigner. Сейчас развиваю Stacklight — каталог AI-инструментов для малого бизнеса и фрилансеров.
 
-Сейчас запускаю **Stacklight** — независимый каталог AI-инструментов для малого бизнеса и фрилансеров. 60 сервисов, 8 категорий, реальные цены в BYN и готовые стеки без хайпа.
+## проекты
 
-**Что делаю**
+### [Stacklight](https://github.com/Kiraschima/stacklight)
 
-- Python-инструменты и автоматизация
-- Статические сайты и генераторы контента
-- ASCII- и глитч-визуал
-- Генеративная графика и видео в TouchDesigner
+Независимый каталог AI-инструментов для малого бизнеса и фрилансеров: 60 сервисов, 8 категорий, цены в BYN и готовые подборки под задачи.
 
----
+Сайт: [kiraschima.github.io/stacklight](https://kiraschima.github.io/stacklight/)
 
-## 02 / избранное
+### [ASCII Neon Player](https://github.com/Kiraschima/ascii-player)
 
-### 01 — Stacklight
-[![stacklight](https://img.shields.io/badge/stacklight-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Kiraschima/stacklight) [![site](https://img.shields.io/badge/site-000000?style=flat-square)](https://kiraschima.github.io/stacklight/)
+Терминальный ASCII-видеоплеер: переводит видео в ASCII прямо в консоли, поддерживает 24-битный цвет, управление в реальном времени и режим камеры.
 
-Независимый каталог AI-инструментов для малого бизнеса и фрилансеров: 60 сервисов, 8 категорий, честные цены и готовые стеки.
-
-`Python` `HTML/CSS` `PHP` `GitHub Actions`
-
-### 02 — ASCII Neon Player
-[![ascii-player](https://img.shields.io/badge/ascii--player-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Kiraschima/ascii-player)
-
-Терминальный ASCII-видеоплеер с неоновым свечением: 24-битный цвет, управление в реальном времени и режим камеры.
-
-`Python` `OpenCV` `NumPy`
-
-### 03 — TouchDesigner Work
-[![touchdesigner](https://img.shields.io/badge/touchdesigner-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Kiraschima/My-Touch-designer-work)
+### [My TouchDesigner Work](https://github.com/Kiraschima/My-Touch-designer-work)
 
 Эксперименты в TouchDesigner: глитч, волновые формы и видео-трекинг.
 
-`TouchDesigner`
-
----
-
-## 03 / стек
-
-```text
-code    Python · JavaScript · PHP
-visual  OpenCV · NumPy · TouchDesigner
-web     HTML · CSS · GitHub Pages · GitHub Actions
-```
-
----
-
+## contributions in the last year
 
 <p align="center">
-  <sub>present day, present time · layer 07</sub>
+  <img src="./assets/contributions.svg" alt="55 contributions in the last year" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://kiraschima.github.io/Kiraschima/contributions.html">открыть интерактивную версию →</a>
 </p>
