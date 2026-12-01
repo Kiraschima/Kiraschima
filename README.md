@@ -1,54 +1,60 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="kiraschima — двоичное растение, растущее на чёрном фоне" width="100%">
+  <img src="./assets/banner.gif" alt="kiraschima — a binary plant growing on a black background" width="100%">
 </p>
 
 <p align="center">
-  <sub>Python-инструменты, ASCII-визуал и генеративная графика</sub>
+  <sub>Python tools, ASCII visuals, and generative graphics</sub>
 </p>
 
-## обо мне
+## about
 
-Меня зовут Kiraschima, я разработчик. Пишу на Python, делаю сайты и небольшие инструменты, экспериментирую с ASCII-графикой и TouchDesigner. Сейчас развиваю Stacklight — каталог AI-инструментов для малого бизнеса и фрилансеров.
+I'm Kiraschima, a developer. I write Python, build websites and small tools, and experiment with ASCII graphics and TouchDesigner. I'm currently building Stacklight — an AI-tools catalog for small businesses and freelancers.
 
-## языки
+## languages
 
 <p>
-  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/HTML-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS">
+  <a href="https://github.com/Kiraschima?tab=repositories&language=python"><img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=javascript"><img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=php"><img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=html"><img src="https://img.shields.io/badge/HTML-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=css"><img src="https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS"></a>
 </p>
 
-## проекты
+## projects
+
+<p align="center">
+  <a href="https://github.com/Kiraschima/stacklight"><img src="https://img.shields.io/badge/Stacklight-000000?style=for-the-badge&logo=github&logoColor=white" alt="Stacklight"></a>
+  <a href="https://github.com/Kiraschima/ascii-player"><img src="https://img.shields.io/badge/ASCII_Neon_Player-000000?style=for-the-badge&logo=github&logoColor=white" alt="ASCII Neon Player"></a>
+  <a href="https://github.com/Kiraschima/My-Touch-designer-work"><img src="https://img.shields.io/badge/My_TouchDesigner_Work-000000?style=for-the-badge&logo=github&logoColor=white" alt="My TouchDesigner Work"></a>
+</p>
 
 ### [Stacklight](https://github.com/Kiraschima/stacklight)
 
-Независимый каталог AI-инструментов для малого бизнеса и фрилансеров: 60 сервисов, 8 категорий, цены в BYN и готовые подборки под задачи.
+An independent AI-tools catalog for small businesses and freelancers: 60 services, 8 categories, BYN pricing, and ready-made stacks for real tasks.
 
-Сайт: [kiraschima.github.io/stacklight](https://kiraschima.github.io/stacklight/)
+Website: [kiraschima.github.io/stacklight](https://kiraschima.github.io/stacklight/)
 
 <p>
-  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS">
+  <a href="https://github.com/Kiraschima/stacklight"><img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://github.com/Kiraschima/stacklight"><img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP"></a>
+  <a href="https://github.com/Kiraschima/stacklight"><img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"></a>
+  <a href="https://github.com/Kiraschima/stacklight"><img src="https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS"></a>
 </p>
 
 ### [ASCII Neon Player](https://github.com/Kiraschima/ascii-player)
 
-Терминальный ASCII-видеоплеер: переводит видео в ASCII прямо в консоли, поддерживает 24-битный цвет, управление в реальном времени и режим камеры.
+A terminal ASCII video player: converts video to ASCII right in the console, supports 24-bit color, real-time controls, and a camera mode.
 
 <p>
-  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <a href="https://github.com/Kiraschima/ascii-player"><img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
 </p>
 
 ### [My TouchDesigner Work](https://github.com/Kiraschima/My-Touch-designer-work)
 
-Эксперименты в TouchDesigner: глитч, волновые формы и видео-трекинг.
+TouchDesigner experiments: glitch, wave forms, and video tracking.
 
 <p>
-  <img src="https://img.shields.io/badge/TouchDesigner-000000?style=flat-square" alt="TouchDesigner">
+  <a href="https://github.com/Kiraschima/My-Touch-designer-work"><img src="https://img.shields.io/badge/TouchDesigner-000000?style=flat-square" alt="TouchDesigner"></a>
 </p>
 
 ## contributions in the last year
@@ -60,5 +66,5 @@
 </p>
 
 <p align="center">
-  <a href="https://kiraschima.github.io/Kiraschima/contributions.html">открыть интерактивную версию →</a>
+  <a href="https://kiraschima.github.io/Kiraschima/contributions.html">open the interactive version →</a>
 </p>
