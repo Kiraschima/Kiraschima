@@ -18,6 +18,11 @@ I'm Kiraschima, a developer. I write Python, build websites and small tools, and
   <a href="https://github.com/Kiraschima?tab=repositories&language=php"><img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP"></a>
   <a href="https://github.com/Kiraschima?tab=repositories&language=html"><img src="https://img.shields.io/badge/HTML-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML"></a>
   <a href="https://github.com/Kiraschima?tab=repositories&language=css"><img src="https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=c%2B%2B"><img src="https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=sql"><img src="https://img.shields.io/badge/SQL-000000?style=flat-square" alt="SQL"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=c%23"><img src="https://img.shields.io/badge/C%23-000000?style=flat-square&logo=csharp&logoColor=white" alt="C#"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=c"><img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=white" alt="C"></a>
+  <a href="https://github.com/Kiraschima?tab=repositories&language=assembly"><img src="https://img.shields.io/badge/Assembler-000000?style=flat-square" alt="Assembler"></a>
 </p>
 
 ## projects
