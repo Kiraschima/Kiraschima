@@ -19,21 +19,21 @@
   <rect width="860" height="170" fill="#0c0b10"/>
   <text x="24" y="27" class="label ink" font-size="13">contributions in the last year</text>
   <text x="836" y="27" class="label muted" font-size="13" text-anchor="end"><tspan class="ink">55</tspan> contributions</text>
-  <text x="88" y="43" class="label dim" font-size="9">дек</text>
-  <text x="140" y="43" class="label dim" font-size="9">янв</text>
-  <text x="205" y="43" class="label dim" font-size="9">фев</text>
-  <text x="257" y="43" class="label dim" font-size="9">мар</text>
-  <text x="309" y="43" class="label dim" font-size="9">апр</text>
-  <text x="361" y="43" class="label dim" font-size="9">май</text>
-  <text x="426" y="43" class="label dim" font-size="9">июн</text>
-  <text x="478" y="43" class="label dim" font-size="9">июл</text>
-  <text x="530" y="43" class="label dim" font-size="9">авг</text>
-  <text x="595" y="43" class="label dim" font-size="9">сен</text>
-  <text x="647" y="43" class="label dim" font-size="9">окт</text>
-  <text x="712" y="43" class="label dim" font-size="9">ноя</text>
-  <text x="48" y="74" class="label dim" font-size="9">пн</text>
-  <text x="48" y="100" class="label dim" font-size="9">ср</text>
-  <text x="48" y="126" class="label dim" font-size="9">пт</text>
+  <text x="88" y="43" class="label dim" font-size="9">Dec</text>
+  <text x="140" y="43" class="label dim" font-size="9">Jan</text>
+  <text x="205" y="43" class="label dim" font-size="9">Feb</text>
+  <text x="257" y="43" class="label dim" font-size="9">Mar</text>
+  <text x="309" y="43" class="label dim" font-size="9">Apr</text>
+  <text x="361" y="43" class="label dim" font-size="9">May</text>
+  <text x="426" y="43" class="label dim" font-size="9">Jun</text>
+  <text x="478" y="43" class="label dim" font-size="9">Jul</text>
+  <text x="530" y="43" class="label dim" font-size="9">Aug</text>
+  <text x="595" y="43" class="label dim" font-size="9">Sep</text>
+  <text x="647" y="43" class="label dim" font-size="9">Oct</text>
+  <text x="712" y="43" class="label dim" font-size="9">Nov</text>
+  <text x="48" y="74" class="label dim" font-size="9">Mon</text>
+  <text x="48" y="100" class="label dim" font-size="9">Wed</text>
+  <text x="48" y="126" class="label dim" font-size="9">Fri</text>
   <rect class="cell level-0" x="88" y="52" width="11" height="11" rx="2" fill="#0c0b10" stroke="#1b1b24" stroke-width="1"><title>2025-11-30 · 0 contributions</title></rect>
   <rect class="cell level-0" x="88" y="65" width="11" height="11" rx="2" fill="#0c0b10" stroke="#1b1b24" stroke-width="1"><title>2025-12-01 · 0 contributions</title></rect>
   <rect class="cell level-0" x="88" y="78" width="11" height="11" rx="2" fill="#0c0b10" stroke="#1b1b24" stroke-width="1"><title>2025-12-02 · 0 contributions</title></rect>
@@ -400,11 +400,11 @@
   <rect class="cell level-0" x="751" y="130" width="11" height="11" rx="2" fill="#0c0b10" stroke="#1b1b24" stroke-width="1"><title>2026-11-28 · 0 contributions</title></rect>
   <rect class="cell level-0" x="764" y="52" width="11" height="11" rx="2" fill="#0c0b10" stroke="#1b1b24" stroke-width="1"><title>2026-11-29 · 0 contributions</title></rect>
   <rect class="cell filled level-4" x="764" y="65" width="11" height="11" rx="2" fill="#ffffff" style="animation-delay: -9.36s"><title>2026-11-30 · 19 contributions</title></rect>
-  <text x="88" y="166" class="label dim" font-size="9">меньше</text>
+  <text x="88" y="166" class="label dim" font-size="9">less</text>
   <rect x="138" y="158" width="9" height="9" rx="2" fill="#0c0b10" stroke="#1b1b24" stroke-width="1"/>
   <rect x="150" y="158" width="9" height="9" rx="2" fill="#565662"/>
   <rect x="162" y="158" width="9" height="9" rx="2" fill="#8a8a96"/>
   <rect x="174" y="158" width="9" height="9" rx="2" fill="#c2c2ca"/>
   <rect x="186" y="158" width="9" height="9" rx="2" fill="#ffffff"/>
-  <text x="200" y="166" class="label dim" font-size="9">больше</text>
+  <text x="200" y="166" class="label dim" font-size="9">more</text>
 </svg>
